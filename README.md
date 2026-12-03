@@ -54,7 +54,7 @@ TrustZar is a secure digital marketplace built around automated escrow protectio
 
 ## Technical Specifications
 
-- **Security & Encryption**: Libsodium (`ext-sodium`) cryptography, HMAC-verified payment webhooks, and mandatory 2FA for sensitive actions
+- **Security & Encryption**: mandatory 2FA for sensitive actions
 - **Notifications**: Real-time Web Push (`VAPID`), email alerts, and live AI + human support chat
 - **App Architecture**: Progressive Web App (`manifest.json` + Service Worker) with responsive desktop and mobile UI
 - **Supported Browsers**: Chrome, Edge, Firefox, Safari (Desktop, Android, and iOS)
